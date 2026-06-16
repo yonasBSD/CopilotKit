@@ -53,7 +53,7 @@
     "@angular/common": "^19.0.0",
     "@angular/compiler": "^19.0.0",
     "@angular/compiler-cli": "^19.0.0",
-    "@angular/core": "^19.0.0",
+    "@angular/core": "^20.3.25",
     "@angular/platform-browser": "^19.0.0",
     "@angular/platform-browser-dynamic": "^19.0.0",
     "@copilotkit/typescript-config": "workspace:*",
@@ -84,7 +84,7 @@
   "peerDependencies": {
     "@angular/cdk": "^19.0.0",
     "@angular/common": "^19.0.0",
-    "@angular/core": "^19.0.0",
+    "@angular/core": "^20.3.25",
     "rxjs": "^7.8.0"
   }
 }
